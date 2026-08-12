@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wisteria Lane Store</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <h1>Wisteria Lane</h1>
+            <span>STORE</span>
+
+        </div>
+
+        <div class="pesquisa">
+
+            <input
+                type="text"
+                id="pesquisa"
+                placeholder="Pesquisar produto..."
+            >
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+        <button id="abrirCarrinho" class="btnCarrinho">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="contadorCarrinho">0</span>
+
+        </button>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="overlay">
+
+            <h2>Everyone Has Secrets.</h2>
+
+            <p>
+                Produtos exclusivos para quem nunca superou
+                Desperate Housewives.
+            </p>
+
+            <a href="#produtos" class="btnHero">
+                Comprar Agora
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FILTROS ================= -->
+
+    <section class="filtros">
+
+        <button class="ativo filtro" data-categoria="todos">
+            Todos
+        </button>
+
+        <button class="filtro" data-categoria="roupas">
+            Roupas
+        </button>
+
+        <button class="filtro" data-categoria="decoracao">
+            Decoração
+        </button>
+
+        <button class="filtro" data-categoria="acessorios">
+            Acessórios
+        </button>
+
+        <button class="filtro" data-categoria="livros">
+            Livros
+        </button>
+
+    </section>
+
+    <!-- ================= PRODUTOS ================= -->
+
+    <main>
+
+        <section
+            id="produtos"
+            class="containerProdutos"
+        >
+
+            <!-- JS gera os cards -->
+
+        </section>
+
+    </main>
+
+    <!-- ================= CARRINHO ================= -->
+
+    <aside id="carrinho">
+
+        <div class="topoCarrinho">
+
+            <h2>
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Meu Carrinho
+
+            </h2>
+
+            <button id="fecharCarrinho">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div id="listaCarrinho">
+
+        </div>
+
+        <div class="rodapeCarrinho">
+
+            <h3>
+
+                Total:
+
+                <span id="total">
+                    R$ 0,00
+                </span>
+
+            </h3>
+
+            <button class="btnFinalizar">
+
+                Finalizar Compra
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= OVERLAY ================= -->
+
+    <div id="overlay"></div>
+
+    <!-- ================= MODAL ================= -->
+
+    <section id="modalProduto">
+
+        <div class="conteudoModal">
+
+            <button id="fecharModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+            <img
+                id="modalImagem"
+                src=""
+                alt=""
+            >
+
+            <h2 id="modalNome"></h2>
+
+            <p id="modalDescricao"></p>
+
+            <h3 id="modalPreco"></h3>
+
+            <button
+                id="modalComprar"
+                class="btnComprar"
+            >
+
+                Adicionar ao Carrinho
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TOAST ================= -->
+
+    <div id="toast">
+
+        Produto adicionado ao carrinho!
+
+    </div>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer>
+
+        <h2>Wisteria Lane Store</h2>
+
+        <p>
+
+            Inspired by Desperate Housewives.
+
+        </p>
+
+        <span>
+
+            © 2026 • Projeto de Desenvolvimento Web por Giovanna Kreche Flores
+
+        </span>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
